@@ -24,7 +24,7 @@ export const Navbar = () => {
               {/* Input Field */}
               <div className='flex bg-blue-400 p-1 border-orange-500 rounded-full'>
                 <input type="text" name='text' id='text' placeholder='Search...' autoComplete='off' className='flex-1 h-[5vh] px-3 focus:outline-0 text-black'/>
-                <button className='bg-gradient-to-b from-pink-200 to-pink-600 text-black w-10 h-10 flex justify-center items-center rounded-full text-xl'>
+                <button className='bg-linear-to-b from-pink-200 to-pink-600 text-black w-10 h-10 flex justify-center items-center rounded-full text-xl'>
                   <IoSearch />
                 </button>
               </div>
