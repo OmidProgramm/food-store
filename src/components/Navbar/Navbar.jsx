@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { GoHeartFill } from "react-icons/go";
 import { HiMiniShoppingBag } from "react-icons/hi2";
 import { IoSearch } from "react-icons/io5";
@@ -7,11 +7,19 @@ import { TbMenu2,TbMenu3 } from "react-icons/tb";
 
 export const Navbar = () => {
   const [showMenu,setShowMenu] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const toggleMenu = ()=>{
     setShowMenu(!showMenu);
   }
+  useEffect(()=>{
+    const handelScroll = ()=>{
+      setIsScrolled(window.scrollY>10);
+    }
+    window.addEventListener('scroll',handelScroll);
+    return ()=> window.removeEventListener('scroll',handelScroll)
+  },[])
   return (
-    <header className=' fixed top-0 left-0 right-0'>
+    <header className={`fixed top-0 left-0 right-0 z-50 ${isScrolled?'drop-shadow-[0_4px_25px_rgba(0,0,0,0.5)]':''}`}>
         <nav className='max-w-350 mx-auto px-10 md:h-[14vh] h-[12vh] flex justify-between items-center'>
             {/* Logo */}
             <a href="#" className='text-blue-300 text-3xl font-bold'>Sho<span className='text-pink-400 uppercase'>pp</span>ing</a>
@@ -48,7 +56,7 @@ export const Navbar = () => {
             </div>
  
              {/* Mobile Menu */}
-            <ul className={`flex flex-col gap-y-12 bg-blue-950/25 backdrop-blur-lg rounded-xl p-10 items-center text-pink-400 gap-x-15 md:hidden absolute top-20 -left-full transform -translate-x-1/2 transition-all duration-500  ${showMenu? "left-4/6":""}`}>
+            <ul className={`flex flex-col gap-y-12 bg-blue-950/25 backdrop-blur-lg rounded-xl shadow-xl p-10 items-center text-pink-400 gap-x-15 md:hidden absolute top-20 -left-full transform -translate-x-1/2 transition-all duration-500  ${showMenu? "left-4/6":""}`}>
                 <li><a href="#" className='text-blue-300 font-semibold tracking-wider hover:text-green-400 '>Home</a></li>
                 <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>About us</a></li>
                 <li><a href="" className='font-semibold tracking-wider hover:text-green-400'>Process</a></li>
