@@ -12,11 +12,11 @@ const Category = () => {
         return (
             <div className='md:flex-1 base-[300px]'>
                 {/* Card Image */}
-                <div className='h-1/3 w-full min-h-[30vh] relative -mb-10'>
-                <img src={card.image} alt="card image" className='h-1/1 object-cover w-1/1 rounded-4xl absolute bottom-0'/>
+                <div className='h-3/5 md:h-1/3 w-full min-h-[30vh] relative -mb-10'>
+                <img src={card.image} alt="card image" className='h-1/1 object-cover w-3/4 md:w-1/1 rounded-4xl absolute left-10 md:left-0 bottom-0'/>
                 </div>
                 {/* Card Content */}
-                <div className='pt-17 p-8 rounded-xl'>
+                <div className='pt-17 mb-5 p-8 rounded-xl'>
                     <h3 className='text-pink-400 text-3xl font-bold'>{card.title}</h3>
                     <p className='text-blue-300 mt-3 mb-9'>{card.description}</p>
                     <Button content="See all"/>
