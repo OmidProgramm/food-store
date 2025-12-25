@@ -12,7 +12,9 @@ const Products = () => {
         <div className="flex gap-3 justify-center mt-10">
           {categories.map((category, index) => {
             return (
-              <button key={index} className={` px-5 py-2 text-lg ${activeTabs===category?'text-blue-300':'text-pink-400'}`}>
+              <button key={index} className={`px-5 py-2 text-lg font-bold hover:text-green-400 cursor-pointer rounded-lg ${activeTabs===category?'text-blue-700 bg-linear-to-b from-pink-200 to-pink-600':'text-pink-400'}`}
+              onClick={()=>setActiveTabs(category)}
+              >
                 {category}
               </button>
             );
