@@ -1,23 +1,23 @@
-import apple '../../assets/images/apple.png';
-import butter '../../assets/images/butter.png';
-import eggs '../../assets/images/eggs.png';
-import meat '../../assets/images/meat.png';
-import kiwi '../../assets/images/kiwi.png';
-import fish '../../assets/images/fish.png';
-import shrimps '../../assets/images/shrimps.png';
-import eggplant '../../assets/images/eggplant.png';
-import greenCapsicum '../../assets/images/green_Capsicum.png';
-import cabbage '../../assets/images/cabbage.png';
-import strwberry '../../assets/images/strwberry.png';
-import banana '../../assets/images/banana.png';
-import bread '../../assets/images/bread.png';
-import yogurt '../../assets/images/yogurt.png';
-import orange '../../assets/images/orange.png';
-import pineApple '../../assets/images/pineApple.png';
-import broccoli '../../assets/images/broccoli.png';
-import cabbage '../../assets/images/cabbage.png';
-import cheese '../../assets/images/cheese.png';
-import chocolate '../../assets/images/chocolate.png';
+import apple from "../../assets/images/apple.png";
+import butter from '../../assets/images/butter.png';
+import eggs from '../../assets/images/eggs.png';
+import meat from '../../assets/images/meat.png';
+import kiwi from '../../assets/images/kiwi.png';
+import fish from '../../assets/images/fish.png';
+import shrimps from '../../assets/images/shrimps.png';
+import eggplant from '../../assets/images/eggplant.png';
+import greenCapsicum from '../../assets/images/green_Capsicum.png';
+import cabbage from '../../assets/images/cabbage.png';
+import strwberry from '../../assets/images/strwberry.png';
+import banana from '../../assets/images/banana.png';
+import bread from '../../assets/images/bread.png';
+import yogurt from '../../assets/images/yogurt.png';
+import orange from '../../assets/images/orange.png';
+import pineApple from '../../assets/images/pineApple.png';
+import broccoli from '../../assets/images/broccoli.png';
+import cabbage2 from '../../assets/images/cabbage.png';
+import cheese from '../../assets/images/cheese.png';
+import chocolate from '../../assets/images/chocolate.png';
 
 
 const products = [

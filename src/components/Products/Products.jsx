@@ -1,8 +1,20 @@
 import React, { useState } from "react";
 import Heading from "../Heading/Heading";
-
+import productList from '../ProductList/ProductList';
+import Cards from "../Cards/Cards";
 
 const Products = () => {
+    const renderCards = productList.map((product)=>{
+        return (
+            <Cards key={product.id}
+            title={product.title}
+            price={product.price}
+            image={product.image}/>
+        )
+    })
+    console.log(renderCards);
+    
+    
   const categories = ["All", "Fruits", "Vegetables", "Dairy", "SeaFood"];
   const [activeTabs, setActiveTabs] = useState("All");
   return (
@@ -20,6 +32,10 @@ const Products = () => {
               </button>
             );
           })}
+        </div>
+        {/* Product Listing */}
+        <div>
+            {renderCards}
         </div>
       </div>
     </section>
