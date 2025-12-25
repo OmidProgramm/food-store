@@ -2,13 +2,13 @@ import React, { useState } from "react";
 import Heading from "../Heading/Heading";
 import productList from '../ProductList/ProductList';
 import Cards from "../Cards/Cards";
+import Button from "../Button/Button";
 
 const Products = () => {
-    const renderCards = productList.map((product)=>{
+    const renderCards = productList.slice(0,8).map((product)=>{
         return (
             <Cards key={product.id}
             name={product.name}
-            category={product.category}
             price={product.price}
             image={product.image}/>
         )
@@ -35,8 +35,11 @@ const Products = () => {
           })}
         </div>
         {/* Product Listing */}
-        <div>
+        <div className="grid grid-cols-4 gap-9 mt-20">
             {renderCards}
+        </div>
+        <div className="mt-15 mx-auto w-fit">
+            <Button content="View more..."/>
         </div>
       </div>
     </section>
