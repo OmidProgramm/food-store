@@ -1,7 +1,7 @@
 import React from 'react'
 import { FaHeart, FaPlus } from 'react-icons/fa';
 import Button from '../Button/Button';
-const Cards = ({ title, price, image }) => {
+const Cards = ({ name, category,price, image }) => {
   return (
     <div>
          {/* Card Icons */}
@@ -19,7 +19,7 @@ const Cards = ({ title, price, image }) => {
         </div>
         {/* Card Content */}
         <div>
-            <h3 className='text-pink-400'>{title}</h3>
+            <h3 className='text-pink-400'>{name}</h3>
             <p className='text-blue-300'>{price}</p>
             <Button content="Shop Now"/>
         </div>

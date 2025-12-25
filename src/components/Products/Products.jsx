@@ -7,7 +7,8 @@ const Products = () => {
     const renderCards = productList.map((product)=>{
         return (
             <Cards key={product.id}
-            title={product.title}
+            name={product.name}
+            category={product.category}
             price={product.price}
             image={product.image}/>
         )
