@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Heading from "../Heading/Heading";
 
+
 const Products = () => {
   const categories = ["All", "Fruits", "Vegetables", "Dairy", "SeaFood"];
   const [activeTabs, setActiveTabs] = useState("All");
@@ -26,3 +27,4 @@ const Products = () => {
 };
 
 export default Products;
+
