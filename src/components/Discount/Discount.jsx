@@ -42,7 +42,7 @@ const Discount = () => {
         First Order Discount
       </h3>
 
-      <p className="text-blue-200 md:text-blue-300 text-sm sm:text-base md:text-lg mt-2 line-clamp-2 w-[88%]">
+      <p className="text-blue-200 mb-3 md:text-blue-300 text-sm sm:text-base md:text-lg mt-2 line-clamp-2 w-[88%]">
         Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo adipisci vitae nam laborum.
       </p>
 
