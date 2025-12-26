@@ -1,11 +1,16 @@
 import React, { useState } from "react";
 import Heading from "../Heading/Heading";
-import productList from '../ProductList/ProductList';
+import ProductList from '../ProductList/ProductList';
 import Cards from "../Cards/Cards";
 import Button from "../Button/Button";
 
 const Products = () => {
-    const renderCards = productList.slice(0,8).map((product)=>{
+
+  const categories = ["All", "Fruits", "Vegetables", "Dairy", "SeaFood"];
+  const [activeTabs, setActiveTabs] = useState("All");
+  let filterdItems= activeTabs === "All"
+  ?ProductList : ProductList.filter((item)=>item.category===activeTabs);
+const renderCards = filterdItems.slice(0,8).map((product)=>{
         return (
             <Cards key={product.id}
             name={product.name}
@@ -13,11 +18,7 @@ const Products = () => {
             image={product.image}/>
         )
     })
-    console.log(renderCards);
-    
-    
-  const categories = ["All", "Fruits", "Vegetables", "Dairy", "SeaFood"];
-  const [activeTabs, setActiveTabs] = useState("All");
+
   return (
     <section>
       <div className="max-w-350 mx-auto px-10 py-20">
