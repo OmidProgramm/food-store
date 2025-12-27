@@ -15,7 +15,7 @@ const Process = () => {
         
                  {/* content */}
                 <div className='flex items-start mt-10 gap-x-5'>
-                        <span className='flex justify-center items-center w-15 h-15 rounded-full text-3xl text-blue-300 bg-linear-to-b from-pink-200 to-pink-600'>{item.icon}</span>
+                        <span className='flex justify-center items-center w-15 h-15 rounded-full text-3xl text-blue-500 bg-linear-to-b from-pink-200 to-pink-600'>{item.icon}</span>
                     <div>
                         <h4 className='text-pink-400 text-2xl font-bold'>{item.title}</h4>
                         <p className='text-blue-300 mt-2 p-3 max-w-xs'>{item.para}</p>
