@@ -8,13 +8,17 @@ import { BsTruck } from "react-icons/bs";
 const Process = () => {
     const renderSteps = steps.map(item=>{
         return (
-            <div key={item.id} className={`flex-1 basis-75 ${item.id%2===0?'md:-mt-100':''}`}>
-                <span className='flex justify-center items-center rounded-full mx-auto w-18 h-18 text-8xl text-pink-400 outline-[3px] outline-dashed bg-white outline-offset-8'>{item.number}</span>
-                <div className='flex items-center mt-10 gap-x-5'>
+            <div key={item.id} className={`flex-1 flex-col items-center md:even:mt-24`}>
+                 {/* number */}
+                <span className='flex justify-center items-center rounded-full mx-auto w-18 h-18 text-8xl text-pink-400 bg-white outline-3 outline-dashed
+        outline-offset-8'>{item.number}</span>
+        
+                 {/* content */}
+                <div className='flex items-start mt-10 gap-x-5'>
                         <span className='flex justify-center items-center w-15 h-15 rounded-full text-3xl text-blue-300 bg-linear-to-b from-pink-200 to-pink-600'>{item.icon}</span>
-                    <div className='flex-1'>
+                    <div>
                         <h4 className='text-pink-400 text-2xl font-bold'>{item.title}</h4>
-                        <p className='text-blue-300 mt-2 p-3'>{item.para}</p>
+                        <p className='text-blue-300 mt-2 p-3 max-w-xs'>{item.para}</p>
                     </div>
                 </div>
             </div>
@@ -27,7 +31,7 @@ const Process = () => {
                 <Heading highligt="Our" heading="Process"/>
             </div>
         </div>
-        <div className='flex flex-wrap justify-center items-center gap-y-1 md:mt-20 mt-10 md:pt-50'>
+        <div className='grid grid-cols-1 md:grid-cols-2 gap-y-20 gap-x-40 justify-items-center mt-16 md:mt-24'>
             {renderSteps}
         </div>
     </section>
