@@ -18,7 +18,7 @@ const Category = () => {
                 {/* Card Content */}
                 <div className='pt-17 pb-15 p-8 rounded-xl'>
                     <h3 className='text-pink-400 text-3xl font-bold'>{card.title}</h3>
-                    <p className='text-blue-300 mt-3 mb-9'>{card.description}</p>
+                    <p className='text-blue-300 mt-3 mb-9 text-left'>{card.description}</p>
                     <Button content="See all"/>
                 </div>
             </div>

@@ -19,7 +19,7 @@ const Hero = () => {
 
             {/* Hero Image */}
             <div className='flex-1 mt-3'>
-                <img src={fruit} alt="Hero Image" className='rounded-lg'/>
+                <img src={fruit} alt="Hero Image" className='rounded-[90px]'/>
             </div>
         </div>
     </section>

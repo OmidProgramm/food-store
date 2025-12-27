@@ -27,9 +27,9 @@ export const Navbar = () => {
             {/* Desktop Menu */}
             <ul className='md:flex items-center text-pink-400 gap-x-15 hidden'>
                 <li><a href="#" className='text-blue-300 font-semibold tracking-wider hover:text-green-400 '>Home</a></li>
-                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>About us</a></li>
+                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>About</a></li>
                 <li><a href="" className='font-semibold tracking-wider hover:text-green-400'>Process</a></li>
-                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>Contact us</a></li>
+                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>Contact</a></li>
             </ul>
 
             {/* Nav Action */}
@@ -58,9 +58,9 @@ export const Navbar = () => {
              {/* Mobile Menu */}
             <ul className={`flex flex-col gap-y-12 bg-blue-950/25 backdrop-blur-lg rounded-xl shadow-xl p-10 items-center text-pink-400 gap-x-15 md:hidden absolute top-20 -left-full transform -translate-x-1/2 transition-all duration-500  ${showMenu? "left-4/6":""}`}>
                 <li><a href="#" className='text-blue-300 font-semibold tracking-wider hover:text-green-400 '>Home</a></li>
-                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>About us</a></li>
+                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>About</a></li>
                 <li><a href="" className='font-semibold tracking-wider hover:text-green-400'>Process</a></li>
-                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>Contact us</a></li>
+                <li><a href="#" className='font-semibold tracking-wider hover:text-green-400'>Contact</a></li>
 
                  <li className='flex bg-blue-400 p-1 border-orange-500 rounded-full md:hidden'>
                 <input type="text" name='text' id='text' placeholder='Search...' autoComplete='off' className='flex-1 h-[5vh] px-3 focus:outline-0 text-black'/>
