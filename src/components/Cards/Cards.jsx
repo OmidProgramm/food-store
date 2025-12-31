@@ -5,7 +5,7 @@ const Cards = ({ name,price, image }) => {
   return (
     <div className='p-4 md:p-5 rounded-xl flex flex-col h-[400-450px] md:h-[480-520px]'>
          {/* Card Icons */}
-        <div className='basis-[15%] md:basis-{20%] flex justify-between'>
+        <div className='basis-[15%] md:basis-{17%] flex justify-between items-center'>
             <span className='text-2xl mr-2 md:text-3xl text-blue-300'>
                 <FaHeart/>
             </span>

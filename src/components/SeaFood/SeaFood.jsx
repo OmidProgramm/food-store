@@ -1,9 +1,11 @@
 import React from 'react'
+import CategoryPage from '../CategoryPage/CategoryPage';
+
 
 const SeaFood = () => {
   return (
     <div>
-        <h1>SeaFood page</h1>
+        <CategoryPage title= "SeaFood"/>
     </div>
   )
 }

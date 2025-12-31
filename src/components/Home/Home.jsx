@@ -7,7 +7,6 @@ import Products from "../Products/Products";
 import Discount from "../Discount/Discount";
 import Process from "../Process/Process";
 import Testimonials from "../Testimonials/Testimonials";
-import Footer from "../Footer/Footer";
 
 export const Home = () => {
   return (
@@ -19,7 +18,6 @@ export const Home = () => {
       <Discount/>
       <Process/>
       <Testimonials/>
-      <Footer/>
     </div>
   );
 };
