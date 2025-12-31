@@ -12,7 +12,6 @@ import Footer from "../Footer/Footer";
 export const Home = () => {
   return (
     <div>
-      <Navbar />
       <Hero />
       <Category/>
       <Values/>

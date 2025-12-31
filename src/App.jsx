@@ -1,14 +1,42 @@
-import React from 'react';
-import { Home } from './components/Home/Home';
+import React from "react";
+import { Home } from "./components/Home/Home";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import Fruits from "./components/Fruits/Fruits";
+import Dairy from "./components/Dairy/Dairy";
+import SeaFood from "./components/SeaFood/SeaFood";
+import AllProducts from "./components/AllProducts/AllProducts";
+import Layout from "./components/Layout/Layout";
 
 function App() {
-  return (
-    
-    <div className='bg-blue-900'>
-      <Home/>
-    </div>
-     
-  )
+  const router = createBrowserRouter([
+    {
+      path: "/",
+      element: <Layout />,
+      children: [
+        {
+          path: "/",
+          element: <Home />,
+        },
+        {
+          path: "/fruits",
+          element: <Fruits />,
+        },
+        {
+          path: "/dairy",
+          element: <Dairy />,
+        },
+        {
+          path: "/seefood",
+          element: <SeaFood />,
+        },
+        {
+          path: "/allproducts",
+          element: <AllProducts />,
+        },
+      ],
+    },
+  ]);
+  return <RouterProvider router={router} />;
 }
 
 export default App;

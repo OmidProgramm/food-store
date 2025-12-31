@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import Heading from "../Heading/Heading";
 import ProductList from '../ProductList/ProductList';
 import Cards from "../Cards/Cards";
-import Button from "../Button/Button";
+import { Link } from "react-router-dom";
 
 const Products = () => {
 
@@ -44,8 +44,17 @@ const renderCards = filterdItems.slice(0,count).map((product)=>{
         <div className="grid grid-cols-2 md:grid-cols-4 gap-9 mt-20">
             {renderCards}
         </div>
-        <div className="mt-15 mx-auto w-fit" onClick={handelClick}>
-            <Button content="View more..." />
+        <div className="mt-15 mx-auto w-fit">
+            <Link
+            to="/allproducts"
+            className="bg-linear-to-b from-pink-200 to-pink-600 text-blue-700 font-bold
+         px-3 py-2 sm:px-6 sm:py-2.5 md:px-8 md:py-3
+         text-sm sm:text-base md:text-lg
+         md:hover:scale-105 md:hover:to-pink-700
+         rounded-lg hover:scale-105 hover:to-pink-700 transition-all duration-300 cursor-pointer"
+          >
+            View All
+          </Link>
         </div>
       </div>
     </section>
