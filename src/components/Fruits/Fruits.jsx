@@ -1,10 +1,11 @@
 import React from 'react'
 import CategoryPage from '../CategoryPage/CategoryPage';
+import BgFruits from '../../assets/images/banner_fruit.png';
 
 const Fruits = () => {
   return (
     <div>
-        <CategoryPage title = "Fruits & Veggies"/>
+        <CategoryPage title = "Fruits & Veggies" bgImage={BgFruits}/>
     </div>
   )
 }
