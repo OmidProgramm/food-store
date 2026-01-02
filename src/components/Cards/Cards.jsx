@@ -3,9 +3,9 @@ import { FaHeart, FaPlus } from 'react-icons/fa';
 import Button from '../Button/Button';
 const Cards = ({ name,price, image }) => {
   return (
-    <div className='p-4 md:p-5 rounded-xl flex flex-col h-[400-450px] md:h-[480-520px]'>
+    <div className='p-4 md:p-5 rounded-xl flex flex-col h-105 md:h-125'>
          {/* Card Icons */}
-        <div className='basis-[15%] md:basis-{17%] flex justify-between items-center'>
+        <div className='h-14 md:h-16 flex justify-between items-center'>
             <span className='text-2xl mr-2 md:text-3xl text-blue-300'>
                 <FaHeart/>
             </span>
@@ -14,11 +14,11 @@ const Cards = ({ name,price, image }) => {
             </button>
         </div>
         {/* Card Image */}
-        <div className='basis-[60%] md:basis-[50%] mt-2'>
-            <img src={image} alt={name} className='w-full h-full object-cover rounded-2xl md:rounded-3xl'/>
+        <div className='flex-1 my-2 overflow-hidden rounded-2xl md:rounded-3xl'>
+            <img src={image} alt={name} className='w-full h-full object-cover'/>
         </div>
         {/* Card Content */}
-        <div className='text-center basis-[25%] md:basis-[30%] box-border'>
+        <div className='text-center h-28 md:h-32'>
             <h3 className='text-pink-400 text-xl md:text-2xl font-semibold'>{name}</h3>
             <p className='text-blue-300 text-xl md:text-2xl font-bold mt-2 md:mt-4 mb-2 md:mb-3'>€{parseFloat(price).toFixed(2)}</p>
             <Button content="Shop Now"/>

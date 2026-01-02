@@ -16,8 +16,8 @@ import 'swiper/css/navigation';
 
 const Testimonials = () => {
   return (
-    <section>
-      <div className="max-w-350 px-10 mx-auto py-20">
+    <section className="">
+      <div className="max-w-350 px-10 mx-auto py-5">
         <Heading highligt="Customers" heading="Saying" />
 
         <div className="flex justify-end py-5 gap-x-3">
@@ -44,7 +44,7 @@ const Testimonials = () => {
           {review.map((item) => {
             return (
               <SwiperSlide
-                className="rounded-xl p-8"
+                className="rounded-xl p-4"
                 key={item.id}
               >
                 <div className="flex gap-5 items-center">

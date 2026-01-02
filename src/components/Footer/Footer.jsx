@@ -3,9 +3,9 @@ import { IoIosArrowForward } from "react-icons/io";
 
 const Footer = () => {
   return (
-    <footer className="py-20">
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-5 max-w-350 px-10 mx-auto py-20">
-        <div className="text-center lg:text-left sm:col-span-2 lg:col-span-2">
+    <footer>
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-5 max-w-350 px-10 mx-auto py-5 ">
+        <div className="text-center lg:text-left sm:col-span-2 lg:col-span-2 ">
           <a href="#" className="text-blue-300 text-3xl font-bold">
             Sho<span className="text-pink-400 uppercase">pp</span>ing
           </a>

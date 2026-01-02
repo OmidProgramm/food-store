@@ -6,7 +6,7 @@ import BgSeaFood from '../../assets/images/banner_seafood.png';
 const SeaFood = () => {
   return (
     <div>
-        <CategoryPage title= "Meat & SeaFood" bgImage={BgSeaFood} categories={['SeaFood']}/>
+        <CategoryPage title= "Meat & SeaFood" bgImage={BgSeaFood} categories={['Meat','SeaFood']}/>
     </div>
   )
 }
