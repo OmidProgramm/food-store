@@ -3,9 +3,13 @@ import Banner from '../Banner/Banner';
 import ProductList from '../ProductList/ProductList';
 import Cards from '../Cards/Cards';
 
-const CategoryPage = ({title,bgImage}) => {
+const CategoryPage = ({title,bgImage,categories=[]}) => {
+    
+    let fiterItems = categories.includes('All')
+    ?ProductList
+    :ProductList.filter(item=>categories.includes(item.category))
 
-    const renderProduct = ProductList.map(product=>{
+    const renderProduct = fiterItems.map(product=>{
         return (
             <Cards key={product.id} name={product.name} price={product.price} image={product.image}/>
         )

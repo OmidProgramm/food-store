@@ -4,7 +4,7 @@ import BgDairy from '../../assets/images/banner_dairy.png';
 const Dairy = () => {
   return (
     <div>
-        <CategoryPage title = "Dairy" bgImage={BgDairy}/>
+        <CategoryPage title = "Dairy & Eggs" bgImage={BgDairy} categories={['Dairy']}/>
     </div>
   )
 }

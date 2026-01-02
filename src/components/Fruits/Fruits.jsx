@@ -5,7 +5,7 @@ import BgFruits from '../../assets/images/banner_fruit.png';
 const Fruits = () => {
   return (
     <div>
-        <CategoryPage title = "Fruits & Veggies" bgImage={BgFruits}/>
+        <CategoryPage title = "Fruits & Veggies" bgImage={BgFruits} categories={['Fruits']}/>
     </div>
   )
 }

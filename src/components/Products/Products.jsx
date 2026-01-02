@@ -8,10 +8,9 @@ const Products = () => {
 
   const categories = ["All", "Fruits", "Vegetables", "Dairy", "SeaFood"];
   const [activeTabs, setActiveTabs] = useState("All");
-  const [count, setCount] = useState(8);
   let filterdItems= activeTabs === "All"
   ?ProductList : ProductList.filter((item)=>item.category===activeTabs);
-const renderCards = filterdItems.slice(0,count).map((product)=>{
+const renderCards = filterdItems.slice(0,8).map((product)=>{
         return (
             <Cards key={product.id}
             name={product.name}
@@ -19,10 +18,6 @@ const renderCards = filterdItems.slice(0,count).map((product)=>{
             image={product.image}/>
         )
     })
-    const handelClick = ()=>{
-      setCount(prev=>prev===8?ProductList.length:8)
-    }
-    console.log(count);
     
   return (
     <section>
