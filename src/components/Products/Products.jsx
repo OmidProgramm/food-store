@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import Heading from "../Heading/Heading";
 import ProductList from '../ProductList/ProductList';
 import Cards from "../Cards/Cards";
@@ -41,7 +41,7 @@ const renderCards = filterdItems.slice(0,8).map((product)=>{
         </div>
         <div className="mt-15 mx-auto w-fit">
             <Link
-            to="/allproducts"
+            to="allproducts"
             className="bg-linear-to-b from-pink-200 to-pink-600 text-blue-700 font-bold
          px-3 py-2 sm:px-6 sm:py-2.5 md:px-8 md:py-3
          text-sm sm:text-base md:text-lg

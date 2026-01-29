@@ -1,4 +1,4 @@
-import React from 'react';
+
 import Heading from '../Heading/Heading';
 import { TbCircleNumber1Filled,TbCircleNumber2Filled,TbCircleNumber3Filled,TbCircleNumber4Filled } from "react-icons/tb";
 import { PiPlantBold,PiFactory } from "react-icons/pi";

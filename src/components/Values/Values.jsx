@@ -1,4 +1,4 @@
-import React from "react";
+
 import Heading from "../Heading/Heading";
 import { FaHeart, FaLeaf, FaSeedling, FaShieldAlt } from "react-icons/fa";
 import basketVegetable from '../../assets/images/basket_Vegetable.png';

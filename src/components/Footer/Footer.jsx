@@ -1,4 +1,4 @@
-import React from "react";
+
 import { IoIosArrowForward } from "react-icons/io";
 
 const Footer = () => {
@@ -6,9 +6,9 @@ const Footer = () => {
     <footer>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-5 max-w-350 px-10 mx-auto py-5 ">
         <div className="text-center lg:text-left sm:col-span-2 lg:col-span-2 ">
-          <a href="#" className="text-blue-300 text-3xl font-bold">
+          <span className="text-blue-300 text-3xl font-bold cursor-pointer">
             Sho<span className="text-pink-400 uppercase">pp</span>ing
-          </a>
+          </span>
           <p className="text-blue-300 mt-6 max-w-xs mx-auto lg:mx-0 text-left whitespace-normal wrap-break-words">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum
             fugit adipisci, minima quos maxime sint.
@@ -21,14 +21,14 @@ const Footer = () => {
             <h5 className="text-pink-400 text-2xl font-bold">Company</h5>
           </li>
           <li className="mt-3">
-            <a href="#" className="text-blue-300 hover:text-green-300">
+            <span className="text-blue-300 hover:text-green-300 cursor-pointer">
               About
-            </a>
+            </span>
           </li>
           <li className="mt-3">
-            <a href="#" className="text-blue-300 hover:text-green-400">
+            <span  className="text-blue-300 hover:text-green-400 cursor-pointer">
               FAQ's
-            </a>
+            </span>
           </li>
         </ul>
         {/* support */}
@@ -37,19 +37,19 @@ const Footer = () => {
             <h5 className="text-pink-400 text-2xl font-bold">Support</h5>
           </li>
           <li className="mt-3">
-            <a href="#" className="text-blue-300 hover:text-green-300">
+            <span  className="text-blue-300 hover:text-green-300 cursor-pointer">
               Support Center
-            </a>
+            </span>
           </li>
           <li className="mt-3">
-            <a href="#" className="text-blue-300 hover:text-green-400">
+            <span  className="text-blue-300 hover:text-green-400 cursor-pointer">
               Feedback
-            </a>
+            </span>
           </li>
           <li className="mt-3">
-            <a href="#" className="text-blue-300 hover:text-green-400">
+            <span  className="text-blue-300 hover:text-green-400 cursor-pointer">
               Contact
-            </a>
+            </span>
           </li>
         </ul>
         {/* Stay Connected */}

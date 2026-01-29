@@ -1,4 +1,4 @@
-import React from 'react';
+
 import Button from '../Button/Button';
 import discountFruit from '../../assets/images/discount_fruit.png';
 const Discount = () => {

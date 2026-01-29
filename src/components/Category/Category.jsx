@@ -61,7 +61,7 @@ const category = [
     description:
       "Fresh, organic produce sourced daily from local farms. Descover a wide selection of seasonal fruits and crisp vegetables.",
     image: FruitsCat,
-    path:'/fruits'
+    path:'fruits'
   },
   {
     id: 2,
@@ -69,7 +69,7 @@ const category = [
     description:
       "High-quality, responsibly sourced meat and seafood. Choose from fresh cuts, marinated options, and more",
     image: meatSeafood,
-    path:'/seefood'
+    path:'seefood'
     
   },
   {
@@ -78,6 +78,6 @@ const category = [
     description:
       "Wholesome dairy products and free-range-eggs. From creamy milk and yogurt to artisanal cheeses.",
     image: eggMilk,
-    path:'/dairy'
+    path:'dairy'
   },
 ];

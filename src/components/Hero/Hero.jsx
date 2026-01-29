@@ -1,5 +1,4 @@
-import React from 'react';
-import shopping from '../../assets/images/shopping.png';
+
 import fruit from '../../assets/images/fruit.png';
 import Button from '../Button/Button';
 
